@@ -1,0 +1,65 @@
+@use '../base/variables' as vars;
+@use '../base/mixins' as mixin;
+
+.intro {
+  overflow: hidden;
+
+  background-image: url('../images/cover.webp');
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+
+  border-radius: 0 0 2rem 2rem;
+
+  &__mask {
+    @include mixin.mask-dark(0.65);
+
+    height: 100%;
+    padding-block: 5rem;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    text-align: center;
+  }
+
+  &__title {
+    @include mixin.custom-text(
+      $font-family: vars.$font-title,
+      $font-size: 4rem,
+      $font-weight: 700,
+      $color: vars.$text-white,
+      $line-height: 1.2
+    );
+
+    margin-bottom: 1.5rem;
+  }
+
+  &__subtitle {
+    @include mixin.custom-text(
+      $font-family: vars.$font-title,
+      $font-size: 2.5rem,
+      $font-weight: 600,
+      $color: vars.$text-white,
+      $line-height: 1.4
+    );
+
+    margin-bottom: 1rem;
+  }
+
+  &__text {
+    max-width: 600px;
+    margin-inline: auto;
+
+    @include mixin.custom-text(
+      $font-family: vars.$font-text,
+      $font-size: 1.25rem,
+      $font-weight: 400,
+      $color: vars.$text-white,
+      $line-height: 1.8
+    );
+
+    margin-bottom: 0;
+  }
+}
