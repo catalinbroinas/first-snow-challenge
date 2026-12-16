@@ -1,0 +1,40 @@
+@use '../base/variables' as vars;
+@use '../base/mixins' as mixin;
+
+.activities {
+  &__badge {
+    display: inline-block;
+    background-color: vars.$primary;
+    padding: 0.5rem;
+    border-radius: 0.5rem;
+
+    @include mixin.custom-text(
+      $font-family: vars.$font-text,
+      $font-weight: 500,
+      $font-size: vars.$fs-sm,
+      $color: vars.$text-white,
+      $line-height: vars.$lh-base
+    );
+
+    margin-bottom: 0.75rem;
+  }
+
+  &__title {
+    @include mixin.title();
+    margin-bottom: 0.5rem;
+  }
+
+  &__text {
+    max-width: 600px;
+
+    @include mixin.custom-text(
+      $font-family: vars.$font-text,
+      $font-weight: 400,
+      $font-size: vars.$fs-lg,
+      $color: vars.$text-secondary,
+      $line-height: vars.$lh-relaxed
+    );
+
+    margin-bottom: 1.5rem;
+  }
+}

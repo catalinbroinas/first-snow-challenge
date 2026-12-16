@@ -17612,6 +17612,36 @@ body {
   margin-bottom: 0;
 }
 
+.activities__badge {
+  display: inline-block;
+  background-color: #173B63;
+  padding: 0.5rem;
+  border-radius: 0.5rem;
+  font-family: "Open Sans", Verdana, Tahoma, sans-serif;
+  font-weight: 500;
+  font-size: 0.875rem;
+  color: #ffffff;
+  line-height: 1.6;
+  margin-bottom: 0.75rem;
+}
+.activities__title {
+  font-family: "Roboto", Arial, Helvetica, sans-serif;
+  font-weight: 700;
+  font-size: 2rem;
+  color: #263746;
+  line-height: 1.2;
+  margin-bottom: 0.5rem;
+}
+.activities__text {
+  max-width: 600px;
+  font-family: "Open Sans", Verdana, Tahoma, sans-serif;
+  font-weight: 400;
+  font-size: 1.25rem;
+  color: #4B5563;
+  line-height: 1.8;
+  margin-bottom: 1.5rem;
+}
+
 .title {
   font-family: "Roboto", Arial, Helvetica, sans-serif;
   font-weight: 700;
