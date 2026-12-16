@@ -1,8 +1,8 @@
 {
-  "name": "template-mdbootstrap-5",
+  "name": "first-snow-challenge",
   "version": "1.0.0",
   "author": "Catalin Broinas",
-  "description": "A reusable static website template built with MDB UI Kit and Sass.",
+  "description": "An experimental landing page celebrating the arrival of the first snow through a seasonal winter challenge.",
   "private": true,
   "type": "module",
   "scripts": {
