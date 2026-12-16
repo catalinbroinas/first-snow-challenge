@@ -9,7 +9,22 @@
   background-size: cover;
   background-position: center;
 
-  border-radius: 0 0 2rem 2rem;
+  border-radius: 0;
+
+  @include mixin.media-breakpoint-up(sm) {
+    border-bottom-left-radius: 1rem;
+    border-bottom-right-radius: 1rem;
+  }
+
+  @include mixin.media-breakpoint-up(lg) {
+    border-bottom-left-radius: 1.5rem;
+    border-bottom-right-radius: 1.5rem;
+  }
+
+  @include mixin.media-breakpoint-up(xxl) {
+    border-bottom-left-radius: 2rem;
+    border-bottom-right-radius: 2rem;
+  }
 
   &__mask {
     background: linear-gradient(
