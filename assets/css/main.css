@@ -17440,8 +17440,8 @@ fieldset:disabled .btn-group-vertical > .btn {
 }
 
 body {
-  background-color: #fbfbfb;
-  color: #332d2d;
+  background-color: #f8fbff;
+  color: #263746;
   font-family: "Open Sans", Verdana, Tahoma, sans-serif;
 }
 
@@ -17454,7 +17454,7 @@ body {
   padding: 0.5rem 0 0;
 }
 .navbar .navbar-toggler {
-  color: #6200ea;
+  color: #173B63;
   padding: 1rem;
 }
 .navbar .navbar-collapse {
@@ -17473,9 +17473,9 @@ body {
   font-family: "Roboto", Arial, Helvetica, sans-serif;
   font-weight: 700;
   font-size: 1.5rem;
-  color: #332d2d;
+  color: #263746;
   line-height: 1.2;
-  color: #6200ea;
+  color: #173B63;
 }
 .navbar .navbar-nav {
   padding: 0;
@@ -17489,11 +17489,11 @@ body {
   font-family: "Roboto", Arial, Helvetica, sans-serif;
   font-weight: 600;
   font-size: 1.25rem;
-  color: #4b5563;
+  color: #4B5563;
   line-height: 1.4;
   position: relative;
   padding: 1rem;
-  color: #332d2d;
+  color: #263746;
 }
 .navbar .navbar-brand::after,
 .navbar .nav-link::after {
@@ -17503,7 +17503,7 @@ body {
   height: 6px;
   left: 50%;
   bottom: 0;
-  background-color: #6200ea;
+  background-color: #173B63;
   transition-property: width, left;
   transition-timing-function: ease-in-out;
   transition-duration: 0.2s;
@@ -17524,7 +17524,7 @@ body {
 }
 .navbar .navbar-brand:focus-visible,
 .navbar .nav-link:focus-visible {
-  outline: 2px solid #6200ea;
+  outline: 2px solid #173B63;
 }
 @media (min-width: 992px) {
   .navbar .navbar-brand {
@@ -17537,13 +17537,13 @@ body {
 }
 
 .footer {
-  background-color: #f5f5f5;
+  background-color: #eaf4fc;
 }
 .footer__copyright {
   font-family: "Open Sans", Verdana, Tahoma, sans-serif;
   font-weight: 400;
   font-size: 0.875rem;
-  color: #4b5563;
+  color: #4B5563;
   line-height: 1.4;
   text-align: center;
   padding: 1rem;
@@ -17554,7 +17554,7 @@ body {
   font-family: "Roboto", Arial, Helvetica, sans-serif;
   font-weight: 700;
   font-size: 2rem;
-  color: #332d2d;
+  color: #263746;
   line-height: 1.2;
 }
 
@@ -17562,7 +17562,7 @@ body {
   font-family: "Roboto", Arial, Helvetica, sans-serif;
   font-weight: 600;
   font-size: 1.5rem;
-  color: #4b5563;
+  color: #4B5563;
   line-height: 1.4;
 }
 
@@ -17570,7 +17570,7 @@ body {
   font-family: "Open Sans", Verdana, Tahoma, sans-serif;
   font-weight: 400;
   font-size: 1rem;
-  color: #4b5563;
+  color: #4B5563;
   line-height: 1.6;
 }
 
@@ -17578,7 +17578,7 @@ body {
   font-family: "Open Sans", Verdana, Tahoma, sans-serif;
   font-weight: 400;
   font-size: 1rem;
-  color: #6b7280;
+  color: #6B7280;
   line-height: 1.6;
 }
 
@@ -17586,7 +17586,7 @@ body {
   font-family: "Open Sans", Verdana, Tahoma, sans-serif;
   font-weight: 400;
   font-size: 0.875rem;
-  color: #4b5563;
+  color: #4B5563;
   line-height: 1.4;
 }
 
@@ -17594,7 +17594,7 @@ body {
   font-family: "Roboto", Arial, Helvetica, sans-serif;
   font-weight: 600;
   font-size: 1.35rem;
-  color: #6200ea;
+  color: #173B63;
   line-height: 1.2;
 }
 
@@ -17602,7 +17602,7 @@ body {
   font-family: "Open Sans", Verdana, Tahoma, sans-serif;
   font-weight: 500;
   font-size: 1.125rem;
-  color: #332d2d;
+  color: #263746;
   line-height: 1.4;
 }
 
@@ -17610,7 +17610,7 @@ body {
   font-family: "Open Sans", Verdana, Tahoma, sans-serif;
   font-weight: 400;
   font-size: 1rem;
-  color: #4b5563;
+  color: #4B5563;
   line-height: 1.6;
 }
 
