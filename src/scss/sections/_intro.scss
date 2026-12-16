@@ -12,10 +12,13 @@
   border-radius: 0 0 2rem 2rem;
 
   &__mask {
-    @include mixin.mask-dark(0.65);
+    background: linear-gradient(
+      rgba(23, 59, 99, 0.65),
+      rgba(23, 59, 99, 0.65)
+    );
 
     height: 100%;
-    padding-block: 5rem;
+    padding-block: clamp(3rem, 6vw, 5rem);
 
     display: flex;
     flex-direction: column;
@@ -27,25 +30,25 @@
   &__title {
     @include mixin.custom-text(
       $font-family: vars.$font-title,
-      $font-size: 4rem,
+      $font-size: clamp(vars.$fs-2xl, 5vw, vars.$fs-4xl),
       $font-weight: 700,
       $color: vars.$text-white,
-      $line-height: 1.2
+      $line-height: vars.$lh-tight
     );
 
-    margin-bottom: 1.5rem;
+    margin-bottom: 1rem;
   }
 
   &__subtitle {
     @include mixin.custom-text(
       $font-family: vars.$font-title,
-      $font-size: 2.5rem,
+      $font-size: clamp(vars.$fs-lg, 3vw, vars.$fs-2xl),
       $font-weight: 600,
-      $color: vars.$text-white,
-      $line-height: 1.4
+      $color: vars.$accent,
+      $line-height: vars.$lh-snug
     );
 
-    margin-bottom: 1rem;
+    margin-bottom: 1.5rem;
   }
 
   &__text {
@@ -54,10 +57,10 @@
 
     @include mixin.custom-text(
       $font-family: vars.$font-text,
-      $font-size: 1.25rem,
+      $font-size: clamp(vars.$fs-base, 2vw, vars.$fs-lg),
       $font-weight: 400,
       $color: vars.$text-white,
-      $line-height: 1.8
+      $line-height: vars.$lh-relaxed
     );
 
     margin-bottom: 0;
