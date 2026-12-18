@@ -17642,6 +17642,28 @@ body {
   margin-bottom: 1.5rem;
 }
 
+.card-activity {
+  height: 100%;
+  background-color: #ffffff;
+  border-radius: 0.75rem;
+}
+.card-activity__title {
+  font-family: "Roboto", Arial, Helvetica, sans-serif;
+  font-weight: 600;
+  font-size: 1.35rem;
+  color: #173B63;
+  line-height: 1.2;
+  margin-bottom: 0.5rem;
+}
+.card-activity__text {
+  font-family: "Open Sans", Verdana, Tahoma, sans-serif;
+  font-weight: 400;
+  font-size: 1rem;
+  color: #4B5563;
+  line-height: 1.6;
+  margin-bottom: 0;
+}
+
 .title {
   font-family: "Roboto", Arial, Helvetica, sans-serif;
   font-weight: 700;
