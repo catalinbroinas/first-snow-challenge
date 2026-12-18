@@ -25,3 +25,25 @@
     margin-bottom: 3rem;
   }
 }
+
+.card-suggestion {
+  height: 100%;
+  background-color: vars.$bg-surface;
+  border-radius: 0.75rem;
+
+  &__image-wrapper {
+    aspect-ratio: 3 / 2;
+    margin: -1rem 1rem 0;
+    overflow: hidden;
+    border-radius: 0.75rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.14);
+  }
+
+  &__image {
+    object-fit: cover;
+  }
+
+  &__mask {
+    background-color: hsla(217, 89%, 51%, 0.15);
+  }
+}
