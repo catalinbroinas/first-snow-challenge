@@ -5,7 +5,7 @@
   &__badge {
     display: inline-block;
     background-color: vars.$primary;
-    padding: 0.5rem;
+    padding: 0.5rem 1rem;
     border-radius: 0.5rem;
 
     @include mixin.custom-text(
