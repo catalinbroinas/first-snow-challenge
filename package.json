@@ -2,7 +2,7 @@
   "name": "first-snow-challenge",
   "version": "1.0.0",
   "author": "Catalin Broinas",
-  "description": "An experimental landing page celebrating the arrival of the first snow through a seasonal winter challenge.",
+  "description": "An experimental winter-themed landing page celebrating the first snowfall.",
   "private": true,
   "type": "module",
   "scripts": {
